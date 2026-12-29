@@ -91,10 +91,10 @@ Lomboz widget'larının kullandığı fotoğraflar. Hepsi kare kırpıldı ve k�
 | g-skgafoss.jpg | Skógafoss, Iceland | Hansueli Krapf · CC BY-SA 3.0 (Wikimedia Commons) |
 | g-jkulsrln.jpg | Jökulsárlón, Iceland | Molechaser · CC BY-SA 2.0 (Wikimedia Commons) |
 | g-hallgrmskirkja.jpg | Hallgrímskirkja, Iceland | Steinninn · CC BY 4.0 (Wikimedia Commons) |
-| g-reynisfjara.jpg | Reynisfjara, Iceland | Strwiki2017 · CC BY-SA 4.0 (Wikimedia Commons) |
+| g-reynisfjara.jpg | Reynisfjara, Iceland | Juan Vargas · CC0 (WordPress Photo Directory) |
 | g-kirkjufell.jpg | Kirkjufell, Iceland | Anjali Kiggal · CC BY-SA 4.0 (Wikimedia Commons) |
 | g-sigiriya.jpg | Sigiriya, Sri Lanka | Wrobell · CC BY-SA 3.0 (Wikimedia Commons) |
-| g-temple-of-the-tooth.jpg | Temple of the Tooth, Sri Lanka | A.Savin · FAL (Wikimedia Commons) |
+| g-temple-of-the-tooth.jpg | Temple of the Tooth, Sri Lanka | Jose Varghese · CC0 (WordPress Photo Directory) |
 | g-nine-arch-bridge.jpg | Nine Arch Bridge, Sri Lanka | MichaelJames2468 · CC BY-SA 4.0 (Wikimedia Commons) |
 | g-galle-fort.jpg | Galle Fort, Sri Lanka | Rovin Shanila · CC BY-SA 4.0 (Wikimedia Commons) |
 | g-dambulla-cave-temple.jpg | Dambulla, Sri Lanka | Lankapic · CC BY 2.5 (Wikimedia Commons) |
